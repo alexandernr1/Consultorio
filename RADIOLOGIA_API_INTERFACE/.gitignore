@@ -1,0 +1,42 @@
+# ========================
+# Ignorar archivos de NetBeans y Maven
+# ========================
+
+# Carpetas de compilación y build
+/target/
+/build/
+/out/
+
+# Archivos temporales de NetBeans
+nbproject/private/
+/nbproject/privado/
+/nbproject/private/*
+*.orig
+
+# Archivos de IDE
+/.idea/
+/*.iml
+*.ipr
+*.iws
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de logs y temporales
+*.log
+*.tmp
+*.bak
+
+# Archivos de configuración específicos del entorno
+*.class
+*.jar
+*.war
+*.ear
+*.swp
+
+# Archivos de configuración de VSCode (si usas)
+.vscode/
+
+# Archivos generados por compilación
+dependency-reduced-pom.xml

@@ -1,0 +1,157 @@
+
+package consultorio.presentacion;
+
+import com.formdev.flatlaf.FlatLightLaf;
+import consultorio.Diseño.AplicarIcono;
+import java.awt.Color;
+import java.awt.event.ActionEvent;
+import javax.swing.Timer;
+import javax.swing.UIManager;
+import javax.swing.UnsupportedLookAndFeelException;
+
+
+public class Carga_sistema extends javax.swing.JFrame {
+
+   
+    public Carga_sistema() {
+        initComponents();
+        setLocationRelativeTo(null);
+         UIManager.put("nimbusOrange", new Color(38, 139, 210));
+         AplicarIcono.icono(this, "/consultorio/imagenes/rayos-x.png");
+         progressbar();
+    }
+     private void progressbar() {
+        // Establecer el color de la barra de progreso una vez (fuera del Timer)
+        // Cambia el color de la barra
+        pgbBarra.setBackground(Color.LIGHT_GRAY); // Cambia el color de fondo (opcional)
+        pgbBarra.setStringPainted(false); // Asegúrate de que el texto se muestre en la barra
+
+        // Configurar el Timer para actualizar la barra de progreso
+        Timer mTimer;
+        mTimer = new Timer(70, (ActionEvent e) -> {
+            int currentValue = pgbBarra.getValue();
+            
+            // Aumentar el valor de la barra de progreso
+            if (currentValue < 100) {
+                pgbBarra.setValue(currentValue + 1);
+            } else {
+                // Detener el timer cuando llegue al 100%
+                ((Timer) e.getSource()).stop();
+                
+                // Abrir el nuevo JFrame (Ejemplo: Jmenuhotel)
+                Inicio menu = new Inicio(); // Reemplaza con el JFrame que deseas abrir
+                menu.setVisible(true);
+                
+                // Cerrar la ventana actual
+                dispose();
+            }
+            
+            // Mostrar el porcentaje en un JLabel
+            lblporcentaje.setText(pgbBarra.getValue() + "%");
+            
+            // Mostrar mensajes en diferentes porcentajes
+            switch (currentValue) {
+                case 30 -> lblcarga.setText("Cargando módulos...");
+                case 60 -> lblcarga.setText("Iniciando servicios...");
+                case 90 -> lblcarga.setText("Finalizando carga...");
+                default -> {
+                }
+            }
+        });
+
+        // Iniciar el timer
+        mTimer.start();
+    }
+
+    @SuppressWarnings("unchecked")
+    // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
+    private void initComponents() {
+
+        jPanel1 = new javax.swing.JPanel();
+        lblcarga = new javax.swing.JLabel();
+        lblporcentaje = new javax.swing.JLabel();
+        pgbBarra = new javax.swing.JProgressBar();
+        imagen = new javax.swing.JLabel();
+
+        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        setUndecorated(true);
+
+        jPanel1.setBackground(new java.awt.Color(0, 204, 204));
+        jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+
+        lblcarga.setText("Cargando...");
+        jPanel1.add(lblcarga, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 270, -1, -1));
+
+        lblporcentaje.setText("%");
+        jPanel1.add(lblporcentaje, new org.netbeans.lib.awtextra.AbsoluteConstraints(220, 270, 30, 20));
+
+        pgbBarra.setBackground(new java.awt.Color(255, 255, 255));
+        jPanel1.add(pgbBarra, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 270, 260, 20));
+
+        imagen.setBackground(new java.awt.Color(255, 255, 255));
+        imagen.setIcon(new javax.swing.ImageIcon(getClass().getResource("/consultorio/imagenes/rayos-x.png"))); // NOI18N
+        jPanel1.add(imagen, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 260, 290));
+
+        javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
+        getContentPane().setLayout(layout);
+        layout.setHorizontalGroup(
+            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(layout.createSequentialGroup()
+                .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, 256, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(0, 0, Short.MAX_VALUE))
+        );
+        layout.setVerticalGroup(
+            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(layout.createSequentialGroup()
+                .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(0, 0, Short.MAX_VALUE))
+        );
+
+        pack();
+    }// </editor-fold>//GEN-END:initComponents
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String args[]) {
+        /* Set the Nimbus look and feel */
+        //<editor-fold defaultstate="collapsed" desc=" Look and feel setting code (optional) ">
+        /* If Nimbus (introduced in Java SE 6) is not available, stay with the default look and feel.
+         * For details see http://download.oracle.com/javase/tutorial/uiswing/lookandfeel/plaf.html 
+         */
+        try {
+            for (javax.swing.UIManager.LookAndFeelInfo info : javax.swing.UIManager.getInstalledLookAndFeels()) {
+                if ("Nimbus".equals(info.getName())) {
+                    javax.swing.UIManager.setLookAndFeel(info.getClassName());
+                    break;
+                }
+            }
+        } catch (ClassNotFoundException ex) {
+            java.util.logging.Logger.getLogger(Carga_sistema.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        } catch (InstantiationException ex) {
+            java.util.logging.Logger.getLogger(Carga_sistema.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        } catch (IllegalAccessException ex) {
+            java.util.logging.Logger.getLogger(Carga_sistema.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        } catch (javax.swing.UnsupportedLookAndFeelException ex) {
+            java.util.logging.Logger.getLogger(Carga_sistema.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        }
+        //</editor-fold>
+         try {
+            UIManager.setLookAndFeel(new FlatLightLaf());
+        } catch (UnsupportedLookAndFeelException e) {
+        }
+
+        /* Create and display the form */
+        java.awt.EventQueue.invokeLater(() -> {
+            new Carga_sistema().setVisible(true);
+        });
+    }
+
+    // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JLabel imagen;
+    private javax.swing.JPanel jPanel1;
+    private javax.swing.JLabel lblcarga;
+    private javax.swing.JLabel lblporcentaje;
+    private javax.swing.JProgressBar pgbBarra;
+    // End of variables declaration//GEN-END:variables
+}

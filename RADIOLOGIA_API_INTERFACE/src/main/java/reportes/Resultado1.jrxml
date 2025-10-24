@@ -1,0 +1,171 @@
+<!-- Created with Jaspersoft Studio version 7.0.1.final using JasperReports Library version 7.0.1-573496633c2b4074e32f433154b543003f7d2498  -->
+<jasperReport name="Resultado" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="30daa393-4071-450f-8778-8304825e5b24">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="consultorio"/>
+	<property name="com.jaspersoft.studio.data.sql.SQLQueryDesigner.sash.w1" value="424"/>
+	<property name="com.jaspersoft.studio.data.sql.SQLQueryDesigner.sash.w2" value="565"/>
+	<parameter name="ID_EXAMEN" class="java.lang.Integer"/>
+	<parameter name="Firma" class="java.io.InputStream"/>
+	<query language="SQL"><![CDATA[]]></query>
+	<field name="idExamen" class="java.lang.Long">
+		<property name="com.jaspersoft.studio.field.name" value="id_examen"/>
+		<property name="com.jaspersoft.studio.field.label" value="id_examen"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="examen"/>
+	</field>
+	<field name="idEmpleado" class="java.lang.Long">
+		<property name="com.jaspersoft.studio.field.name" value="id_empleado"/>
+		<property name="com.jaspersoft.studio.field.label" value="id_empleado"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="examen"/>
+	</field>
+	<field name="idEstudio" class="java.lang.Long">
+		<property name="com.jaspersoft.studio.field.name" value="id_estudio"/>
+		<property name="com.jaspersoft.studio.field.label" value="id_estudio"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="examen"/>
+	</field>
+	<field name="idPaciente" class="java.lang.Long">
+		<property name="com.jaspersoft.studio.field.name" value="id_paciente"/>
+		<property name="com.jaspersoft.studio.field.label" value="id_paciente"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="examen"/>
+	</field>
+	<field name="idEmpresa" class="java.lang.Long">
+		<property name="com.jaspersoft.studio.field.name" value="id_empresa"/>
+		<property name="com.jaspersoft.studio.field.label" value="id_empresa"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="examen"/>
+	</field>
+	<field name="consecutivo" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="consecutivo"/>
+		<property name="com.jaspersoft.studio.field.label" value="consecutivo"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="examen"/>
+	</field>
+	<field name="fecha" class="java.time.LocalDateTime">
+		<property name="com.jaspersoft.studio.field.name" value="fecha"/>
+		<property name="com.jaspersoft.studio.field.label" value="fecha"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="examen"/>
+	</field>
+	<field name="diagnostico" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="diagnostico"/>
+		<property name="com.jaspersoft.studio.field.label" value="diagnostico"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="examen"/>
+	</field>
+	<field name="porcentaje" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="porcentaje"/>
+		<property name="com.jaspersoft.studio.field.label" value="porcentaje"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="examen"/>
+	</field>
+	<field name="descuento" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="descuento"/>
+		<property name="com.jaspersoft.studio.field.label" value="descuento"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="examen"/>
+	</field>
+	<field name="estado" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="estado"/>
+		<property name="com.jaspersoft.studio.field.label" value="estado"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="examen"/>
+	</field>
+	<field name="nombrePaciente" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="nombre_paciente"/>
+		<property name="com.jaspersoft.studio.field.label" value="nombre_paciente"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="paciente"/>
+	</field>
+	<field name="descripcion" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="descripcion"/>
+		<property name="com.jaspersoft.studio.field.label" value="descripcion"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="estudio"/>
+	</field>
+	<field name="textoNormal" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="TEXTO_NORMAL"/>
+		<property name="com.jaspersoft.studio.field.label" value="TEXTO_NORMAL"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="estudio"/>
+	</field>
+	<field name="nombreEmpresa" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="nombre_empresa"/>
+		<property name="com.jaspersoft.studio.field.label" value="nombre_empresa"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="empresa"/>
+	</field>
+	<field name="edad" class="java.lang.String"/>
+	<background splitType="Stretch"/>
+	<title height="110" splitType="Stretch">
+		<element kind="staticText" uuid="d7d0b7b8-9ddc-4876-a677-d1979c366979" x="40" y="0" width="410" height="30" fontName="Arial" fontSize="19.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[DRA. ASTRID MEJIA HERNANDEZ]]></text>
+		</element>
+		<element kind="staticText" uuid="84eebd9b-568e-460c-b23d-931ef7734fdb" x="80" y="32" width="340" height="18" fontName="Arial" fontSize="13.0" bold="true" hTextAlign="Center" vTextAlign="Top">
+			<text><![CDATA[UNIVERSIDAD DE CARTAGENA]]></text>
+		</element>
+		<element kind="staticText" uuid="3557f831-80bd-43a7-90d2-50b1d2ca5f2e" x="130" y="50" width="260" height="20" fontName="Arial" fontSize="13.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[MEDICO RADIOLOGO]]></text>
+		</element>
+		<element kind="staticText" uuid="4a2ffc5d-fcfd-4cce-9965-68ce8d9c5134" x="197" y="70" width="130" height="20" fontName="Arial" fontSize="14.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[NIT: 33155951-5]]></text>
+		</element>
+	</title>
+	<columnHeader height="144" splitType="Stretch">
+		<element kind="textField" uuid="0cd56032-9935-4165-b853-2a4d2835435c" x="100" y="20" width="240" height="20" fontName="Arial" fontSize="14.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+			<expression><![CDATA[$F{edad}]]></expression>
+		</element>
+		<element kind="staticText" uuid="d739d70e-3c93-471f-8db9-b872afe3a5dd" x="0" y="0" width="100" height="20" fontName="Arial" fontSize="12.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+			<text><![CDATA[NOMBRE:]]></text>
+		</element>
+		<element kind="staticText" uuid="78492040-f223-484c-be4d-b42ccb29a32b" x="0" y="20" width="100" height="20" fontName="Arial" fontSize="12.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+			<text><![CDATA[EDAD:]]></text>
+		</element>
+		<element kind="staticText" uuid="70a175c7-9638-4391-98aa-a47e3768caea" x="0" y="40" width="100" height="20" fontName="Arial" fontSize="12.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+			<text><![CDATA[ESTUDIO:]]></text>
+		</element>
+		<element kind="staticText" uuid="7ef9f638-c5a0-48e9-88e2-4a639ea1c897" x="0" y="60" width="100" height="20" fontName="Arial" fontSize="12.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+			<text><![CDATA[FECHA:]]></text>
+		</element>
+		<element kind="staticText" uuid="f072750b-fdd8-4ae4-998e-e975422e898e" x="0" y="80" width="100" height="20" fontName="Arial" fontSize="12.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+			<text><![CDATA[EMPRESA:]]></text>
+		</element>
+		<element kind="staticText" uuid="21422766-6db3-4c90-8b8c-0b1a39289ede" x="0" y="100" width="100" height="20" fontName="Arial" fontSize="12.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+			<text><![CDATA[No ESTUDIO:]]></text>
+		</element>
+		<element kind="textField" uuid="1b7e20e7-0e14-441c-b851-700bfa860d6b" x="100" y="0" width="290" height="20" fontName="Arial" fontSize="12.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+			<expression><![CDATA[$F{nombrePaciente}]]></expression>
+		</element>
+		<element kind="textField" uuid="73fe457a-24f5-4df5-8e84-4fc683ce9aae" x="100" y="60" width="97" height="20" fontSize="12.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+			<expression><![CDATA[$F{fecha}]]></expression>
+		</element>
+		<element kind="textField" uuid="ccf81189-117f-4ae1-920a-a835cdd815b7" x="100" y="40" width="450" height="20" fontSize="12.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+			<expression><![CDATA[$F{descripcion}]]></expression>
+		</element>
+		<element kind="textField" uuid="367a0a80-ddfe-425f-a6bc-0ef6270a2e11" x="100" y="80" width="290" height="20" fontSize="12.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+			<expression><![CDATA[$F{nombreEmpresa}]]></expression>
+		</element>
+		<element kind="textField" uuid="67bc60c7-fa64-460e-8565-45ed5dbc95e9" x="100" y="100" width="180" height="20" fontSize="12.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+			<expression><![CDATA[$F{consecutivo}]]></expression>
+		</element>
+		<element kind="staticText" uuid="48eb8219-629e-4981-be93-69063f646c6e" x="151" y="114" width="241" height="30" fontName="Arial" fontSize="16.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Resultado del estudio]]></text>
+		</element>
+	</columnHeader>
+	<detail>
+		<band height="269" splitType="Stretch">
+			<element kind="textField" uuid="e594368f-5fa0-42ee-b1f1-5a672b9fe6ee" x="0" y="0" width="560" height="264" fontSize="12.0" bold="true">
+				<expression><![CDATA[$F{diagnostico}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="d3294c7c-9866-463e-9f3f-e4e16774954e"/>
+			</element>
+		</band>
+	</detail>
+	<columnFooter height="234" splitType="Stretch">
+		<element kind="staticText" uuid="d11232be-3c06-4fd3-8dfc-384e3bbf5828" x="0" y="80" width="40" height="30" fontName="Arial" fontSize="16.0" bold="true" hTextAlign="Left" vTextAlign="Bottom">
+			<text><![CDATA[ATT.]]></text>
+		</element>
+		<element kind="staticText" uuid="5a29b33a-b84c-459e-a454-c44ffd8381dd" x="0" y="110" width="280" height="30" fontName="Arial" fontSize="14.0" bold="true" vTextAlign="Bottom">
+			<text><![CDATA[ASTRID MEJIA HERNANDEZ]]></text>
+		</element>
+		<element kind="staticText" uuid="fe9bfad6-2392-48e7-b1b2-86d42672ccd9" x="100" y="160" width="343" height="54" fontName="Arial" fontSize="12.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Manga calle del Bouquet No.25-93 Tel: 605 6795307 Cartagena  de indias colombia                                        diagnosticoporimagen2010@hotmail.com ]]></text>
+		</element>
+		<element kind="textField" uuid="9a497eca-7f3a-491f-b0c3-5a50a70b46af" x="100" y="216" width="95" height="16" fontName="Arial" fontSize="12.0" pattern="M/d/yy h:mm a" bold="true" vTextAlign="Middle">
+			<expression><![CDATA[new java.util.Date()]]></expression>
+		</element>
+		<element kind="staticText" uuid="d3179e2c-d66c-450a-8c71-1518ed4660e8" x="0" y="214" width="100" height="20" fontName="Arial" bold="true" vTextAlign="Middle">
+			<text><![CDATA[Fecha de impresion:]]></text>
+		</element>
+		<element kind="image" uuid="d5cf202d-2242-4deb-af19-412c0925234f" x="40" y="55" width="230" height="55">
+			<expression><![CDATA[$P{Firma}
+]]></expression>
+		</element>
+	</columnFooter>
+</jasperReport>
